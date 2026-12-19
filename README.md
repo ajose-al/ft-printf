@@ -30,7 +30,7 @@ make re
 ```c
 #include "ft_printf.h"
 ```
-#### Compile your Program with ft\_printf after Building
+#### Compile your Program with `ft_printf` after Building
 > with `libftprintf.a` and `ft_printf.h` files inside your working directory.
 ```bash
 cc -Wall -Werror -Wextra your_program_file.c libftprintf.a
