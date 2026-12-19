@@ -44,4 +44,3 @@ cc -Wall -Werror -Wextra your_program_file.c -L. -lftprintf
 Although I'm not against AI; I do not directly use or recommend its usage for learning things you take seriously.
 
 This project was indirectly aided by AI in the form of development tools created by other people.
-
