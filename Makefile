@@ -2,7 +2,7 @@ NAME = libftprintf.a
 
 CFLAGS = -Wall -Werror -Wextra
 
-FILES = ft_printf.c printers.c formatters.c ft_putnbr_base.c
+FILES = ft_printf.c printers.c modifiers.c ft_putnbr_base.c
 
 OBJS = $(FILES:.c=.o)
 

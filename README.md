@@ -7,7 +7,7 @@ This project consists on recoding `printf()`. The main goal is to learn about us
 
 The implementation is very straight forward; consisting of the project entrypoint function `int ft_printf(const char *format, ...)` in the `ft_printf.c` file with the high level parsing of the `%` characters and `printf_engine` for the conditional calling of each one the modifiers.
 
-The core functionality of this project lives in `ft_putnbr_base.c` that is able to print any numeric base, called from each one of the `formatters.c` file modifier functions. The `printers.c` file contains only `ft_putchar` and `ft_putstr` functions for utility.
+The core functionality of this project lives in `ft_putnbr_base.c` that is able to print any numeric base, called from each one of the `modifiers.c` file modifier functions. The `printers.c` file contains only `ft_putchar` and `ft_putstr` functions for utility.
 
 # Instructions
 #### How to Compile the Library
