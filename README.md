@@ -9,7 +9,7 @@ The implementation is very straight forward; consisting of the project entrypoin
 
 The core functionality of this project lives in `ft_putnbr_base.c` that is able to print any numeric base, called from each one of the `modifiers.c` file modifier functions. The `printers.c` file contains only `ft_putchar` and `ft_putstr` functions for utility.
 
-### Algorithm and Data Structures rationale
+### Algorithms and Data Structures rationale
 The main chosen algorithm was `ft_putnbr_base` so it can support every numeric printing operation independently of the numeric base, which makes the code very straight forward and easy to reuse in case of improvements needed to the project.
 
 Regarding the main data structure, it actually does not exist, because since I didn't implemented the bonus, I don't have any memory allocations; only direct parsing and calling of each one of the modifier functions.
