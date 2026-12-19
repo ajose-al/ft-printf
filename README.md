@@ -3,7 +3,9 @@ _This project has been created as part of the 42 curriculum by ajose-al._
 # Description
 > ft\_printf - Because ft\_putnbr() and ft\_putstr() aren’t enough
 
-This project consists on recoding printf(). The main goal is to learn about using variable number of arguments (variadic functions).
+This project consists on recoding `printf()`. The main goal is to learn about using variable number of arguments in functions (variadic functions) and deeply understand variable types representation in C.
+
+The implementation is very straight forward; consisting of the project entrypoint function `int	ft_printf(const char *format, ...)` in the `ft_printf.c` file with the high level parsing of the `%` characters and `printf_engine` for the conditional calling of each one the modifiers.
 
 # Instructions
 #### How to Compile the Library
